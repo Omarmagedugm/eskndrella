@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-11-02",
+  "reviewedAt": "2026-11-18",
   "timeZone": "Africa/Cairo",
   "sources": [
     {"id":"epl-smouha","name":"رابطة الأندية — جدول سموحة","url":"https://egyptianproleague.com/team/11/detials/860/matches"},
@@ -22,7 +22,9 @@
     {"id":"sporting-padel","name":"بوابة البادل المرتبطة بموقع سبورتنج","url":"https://paddle.datasofteg.com/Authentication"},
     {"id":"olympic-club","name":"النادي الأوليمبي المصري","url":"https://olympiclub.com/"},
     {"id":"abuqir-club","name":"شركة أبو قير للأسمدة — النادي","url":"https://abuqir.net/abu-qir-club/"},
-    {"id":"marathon-ba","name":"مكتبة الإسكندرية — برنامج نوفمبر ٢٠٢٦","url":"https://www.bibalex.org/ar/events/showevents_month?day=18&month=11&page=1&year=2026"}
+    {"id":"marathon-ba","name":"مكتبة الإسكندرية — برنامج نوفمبر ٢٠٢٦","url":"https://www.bibalex.org/ar/events/showevents_month?day=18&month=11&page=1&year=2026"},
+    {"id":"ittihad-gouna-channel","name":"قناة الاتحاد السكندري — إعلان مباراة الجونة","url":"https://www.facebook.com/ItthadAlexChannel/posts/pfbid02WrxiHQuKeaVYmZgzvdHE6jXPE1uvPYmGGH8yZnhnwLzBpkV5s7hz6nJf8p7cmGFUl"},
+    {"id":"ittihad-gezira-channel","name":"قناة الاتحاد السكندري — إعلان مباراة الجزيرة","url":"https://www.facebook.com/ItthadAlexChannel/posts/pfbid021MK1azwbK6x25BWvxh5XrrK8mcMkc9uMfKAWrVSKH48XFWCvLm4KaDCdvCXxweBsl"}
   ],
   "clubs": [
     {"id":"ittihad","name":"الاتحاد","shortName":"الاتحاد","color":"#247b50","region":"الإسكندرية","sports":["football","basketball","volleyball"],"summary":"أخبار كرة القدم والسلة والطائرة والألعاب الفردية من موقع النادي.","sourceId":"ittihad-club","fixturesSourceId":"epl-ittihad"},
@@ -43,6 +45,8 @@
     {"id":"smouha-pyramids-20261103","clubIds":["smouha"],"home":"سموحة","away":"بيراميدز","sport":"football","competition":"كأس عاصمة مصر — رابطة الأندية","date":"2026-11-03","startsAt":"2026-11-03T20:00:00+02:00","scheduleStatus":"listed","venue":"استاد برج العرب بالإسكندرية","sourceIds":["smouha-pyramids-youm7","smouha-pyramids","smouha-goltiki"],"note":"موعد مرتقب في الثامنة مساءً باستاد برج العرب؛ راجع التحديثات القريبة من المباراة."},
     {"id":"ghazl-ittihad-20261104","clubIds":["ittihad"],"home":"غزل المحلة","away":"الاتحاد","sport":"football","competition":"كأس مصر","date":"2026-11-04","startsAt":"2026-11-04T17:00:00+02:00","scheduleStatus":"listed","venue":"استاد غزل المحلة","sourceIds":["ittihad-cup","ittihad-cup-time"],"note":"مواجهة قوية في دور الـ ١٦ لكأس مصر بالساعة الخامسة مساءً بتوقيت إسكندرية والقاهرة."},
     {"id":"nasser-pharco-20261112","clubIds":["pharco"],"home":"النصر القاهرة","away":"فاركو","sport":"football","competition":"دوري المحترفين","date":"2026-11-12","startsAt":"2026-11-12T14:30:00+02:00","scheduleStatus":"listed","venue":"استاد القاهرة الفرعي","sourceIds":["pharco-fixtures"],"note":"مباراة الجولة المقبلة لفاركو في دوري المحترفين."},
+    {"id":"gouna-ittihad-20261118","clubIds":["ittihad"],"home":"الجونة","away":"الاتحاد","sport":"football","competition":"كأس مصر","date":"2026-11-18","startsAt":"2026-11-18T17:00:00+02:00","scheduleStatus":"listed","venue":"استاد خالد بشارة بالجونة","sourceIds":["ittihad-gouna-channel"],"note":"مواجهة زعيم الثغر أمام الجونة في دور الـ ١٦ لكأس مصر على استاد خالد بشارة في الخامسة مساءً."},
+    {"id":"ittihad-basket-gezira-20261118","clubIds":["ittihad"],"home":"الاتحاد","away":"الجزيرة","sport":"basketball","competition":"دوري المرتبط لكرة السلة","date":"2026-11-18","startsAt":"2026-11-18T20:00:00+02:00","scheduleStatus":"listed","venue":"صالة برج العرب المغطاة","sourceIds":["ittihad-gezira-channel","ittihad-basket"],"note":"ذهاب نصف نهائي دوري المرتبط: سلة زعيم الثغر تواجه الجزيرة بصالة برج العرب المغطاة في الثامنة مساءً."},
     {"id":"baladia-haras-20261119","clubIds":["haras"],"home":"بلدية المحلة","away":"حرس الحدود","sport":"football","competition":"دوري المحترفين","date":"2026-11-19","startsAt":"2026-11-19T15:00:00+02:00","scheduleStatus":"listed","venue":"استاد بلدية المحلة","sourceIds":["haras-fixtures"],"note":"لقاء حرس الحدود خارج الديار في المحلة الكبرى."},
     {"id":"degla-ittihad-20261124","clubIds":["ittihad"],"home":"وادي دجلة","away":"الاتحاد","sport":"football","competition":"الدوري المصري الممتاز","date":"2026-11-24","startsAt":"2026-11-24T18:00:00+02:00","scheduleStatus":"listed","venue":"استاد السلام الدولي","sourceIds":["epl-ittihad","ittihad-degla-time"],"note":"لقاء الجولة القادمة لزعيم الثغر في الدوري المصري الممتاز."},
     {"id":"smouha-bank-20261124","clubIds":["smouha"],"home":"سموحة","away":"البنك الأهلي","sport":"football","competition":"الدوري المصري الممتاز","date":"2026-11-24","startsAt":"2026-11-24T19:00:00+02:00","scheduleStatus":"listed","venue":"استاد الإسكندرية الدولي","sourceIds":["epl-smouha","smouha-bank-time"],"note":"مباراة هامة لسموحة على أرضية استاد الإسكندرية."},
